@@ -1,0 +1,57 @@
+name: sync
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - id: sync
+        run: npm run sync
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - if: steps.sync.outputs.changed == 'true'
+        run: npm run build
+      - id: pr
+        if: steps.sync.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          # PRs opened with the default GITHUB_TOKEN don't trigger other
+          # workflows, so validate wouldn't run. SYNC_TOKEN is a fine-grained
+          # PAT or GitHub App token with contents + pull-requests write.
+          token: ${{ secrets.SYNC_TOKEN || github.token }}
+          branch: sync/sources
+          delete-branch: true
+          commit-message: "Sync outside skill sources"
+          title: "Sync outside skill sources"
+          body-path: .tmp/sync-pr-body.md
+          add-paths: |
+            sources.lock.json
+            catalog.json
+            .claude-plugin/marketplace.json
+            README.md
+          labels: sync
+      - name: Auto-merge when validate passes
+        if: steps.sync.outputs.auto_merge == 'true' && steps.pr.outputs.pull-request-number != ''
+        run: gh pr merge "${{ steps.pr.outputs.pull-request-number }}" --auto --squash
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_TOKEN || github.token }}

@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "id": "anthropic",
+      "label": "From Claude",
+      "repo": "anthropics/skills",
+      "ref": "main",
+      "autoMerge": true,
+      "exclude": ["template-skill"]
+    }
+  ]
+}

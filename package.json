@@ -1,0 +1,20 @@
+{
+  "name": "make0-awesome-skills",
+  "private": true,
+  "type": "module",
+  "description": "Skills for Make0 and Claude, plus the catalog the Make0 desktop app reads.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsx scripts/build-catalog.ts",
+    "check": "tsx scripts/build-catalog.ts --check",
+    "sync": "tsx scripts/sync-sources.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "yaml": "^2.6.0"
+  }
+}

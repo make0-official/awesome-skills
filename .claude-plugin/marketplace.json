@@ -1,0 +1,55 @@
+{
+  "name": "make0-awesome-skills",
+  "owner": {
+    "name": "make0"
+  },
+  "metadata": {
+    "description": "Skills for Make0 and Claude. Most need the Make0 Mac app's tools; see the README for which also work in Claude Code.",
+    "version": "1"
+  },
+  "plugins": [
+    {
+      "name": "make0-skills",
+      "description": "Make0's skills: video, brand, social, automation, memory, canvas and Mac recipes.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ad-creative-variants",
+        "./skills/audiogram",
+        "./skills/brain-checkup",
+        "./skills/brand-kit-from-website",
+        "./skills/clean-up-my-audio",
+        "./skills/course-from-topic",
+        "./skills/daily-learning-drip",
+        "./skills/deep-research",
+        "./skills/files-to-brain",
+        "./skills/help-center-from-screenshots",
+        "./skills/kids-story-in-my-voice",
+        "./skills/launch-video",
+        "./skills/linkedin-banner-and-profile-kit",
+        "./skills/log-a-decision",
+        "./skills/meeting-prep-from-brain",
+        "./skills/meeting-recording-to-notes",
+        "./skills/monday-briefing",
+        "./skills/narrate-in-my-voice",
+        "./skills/on-brand-social-graphic",
+        "./skills/personal-site-from-brain",
+        "./skills/personal-writing-style",
+        "./skills/pitch-deck-from-notes",
+        "./skills/product-photo-shoot",
+        "./skills/project-brain-guide",
+        "./skills/quarterly-goals-review",
+        "./skills/redub-in-my-voice",
+        "./skills/screenshot-site-audit",
+        "./skills/set-up-my-brain",
+        "./skills/tailored-resume",
+        "./skills/talking-head-motion-graphics",
+        "./skills/translate-and-dub",
+        "./skills/viral-reel-teardown",
+        "./skills/weekly-review-to-brain",
+        "./skills/what-did-we-decide",
+        "./skills/youtube-thumbnail"
+      ]
+    }
+  ]
+}
