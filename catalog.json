@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T10:05:24Z",
+  "generatedAt": "2026-12-07T10:06:45Z",
   "sections": [
     {
       "id": "make0",
@@ -45,8 +45,8 @@
       "author": "Make0",
       "repo": "make0-official/awesome-skills",
       "path": "skills/animated-storybook-in-my-voice",
-      "sha": "87316110cca98eeb0289b9179954daea35b8d196",
-      "url": "https://github.com/make0-official/awesome-skills/tree/87316110cca98eeb0289b9179954daea35b8d196/skills/animated-storybook-in-my-voice",
+      "sha": "f100a7f9ba41666613f17ad02b1b1147893978c8",
+      "url": "https://github.com/make0-official/awesome-skills/tree/f100a7f9ba41666613f17ad02b1b1147893978c8/skills/animated-storybook-in-my-voice",
       "worksInClaude": false,
       "license": "MIT"
     },
@@ -235,8 +235,8 @@
       "author": "Make0",
       "repo": "make0-official/awesome-skills",
       "path": "skills/kids-story-in-my-voice",
-      "sha": "4c4e5cb364b55f26b196e7078c4c3edfd5ac5149",
-      "url": "https://github.com/make0-official/awesome-skills/tree/4c4e5cb364b55f26b196e7078c4c3edfd5ac5149/skills/kids-story-in-my-voice",
+      "sha": "f100a7f9ba41666613f17ad02b1b1147893978c8",
+      "url": "https://github.com/make0-official/awesome-skills/tree/f100a7f9ba41666613f17ad02b1b1147893978c8/skills/kids-story-in-my-voice",
       "worksInClaude": false,
       "license": "MIT"
     },
