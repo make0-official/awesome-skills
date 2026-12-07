@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T05:55:31Z",
+  "generatedAt": "2026-12-07T10:05:24Z",
   "sections": [
     {
       "id": "make0",
@@ -28,6 +28,25 @@
       "path": "skills/ad-creative-variants",
       "sha": "4c4e5cb364b55f26b196e7078c4c3edfd5ac5149",
       "url": "https://github.com/make0-official/awesome-skills/tree/4c4e5cb364b55f26b196e7078c4c3edfd5ac5149/skills/ad-creative-variants",
+      "worksInClaude": false,
+      "license": "MIT"
+    },
+    {
+      "name": "animated-storybook-in-my-voice",
+      "description": "Turn a story (book-page photo, pasted text or idea, any language) into a 2.5D animated storybook video narrated in the user's cloned voice — rigged characters, parallax world, synced captions, rendered with HyperFrames. Use for \"animate this story in my voice\" or a narrated cartoon reel.",
+      "section": "make0",
+      "category": "video",
+      "requires": [
+        "generate_speech",
+        "generate_image",
+        "code_sandbox",
+        "retrieve_memories"
+      ],
+      "author": "Make0",
+      "repo": "make0-official/awesome-skills",
+      "path": "skills/animated-storybook-in-my-voice",
+      "sha": "87316110cca98eeb0289b9179954daea35b8d196",
+      "url": "https://github.com/make0-official/awesome-skills/tree/87316110cca98eeb0289b9179954daea35b8d196/skills/animated-storybook-in-my-voice",
       "worksInClaude": false,
       "license": "MIT"
     },

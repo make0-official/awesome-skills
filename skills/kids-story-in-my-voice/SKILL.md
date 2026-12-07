@@ -10,7 +10,7 @@ metadata:
 ---
 # Kids' story in my voice
 
-A short story a child will ask for again, in the voice they know best.
+A short story a child will ask for again, in the voice they know best. For a fully animated video (rigged characters, parallax world, synced captions) of an existing or new story, use `animated-storybook-in-my-voice` instead.
 
 ## 1. Ask (one message, warm)
 
