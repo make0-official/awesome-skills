@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T10:06:45Z",
+  "generatedAt": "2026-12-07T18:21:43Z",
   "sections": [
     {
       "id": "make0",
@@ -702,7 +702,7 @@
       "name": "algorithmic-art",
       "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avo",
       "section": "anthropic",
-      "category": "other",
+      "category": "image",
       "requires": [],
       "author": "anthropics",
       "repo": "anthropics/skills",
@@ -730,7 +730,7 @@
       "name": "canvas-design",
       "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
       "section": "anthropic",
-      "category": "canvas",
+      "category": "image",
       "requires": [],
       "author": "anthropics",
       "repo": "anthropics/skills",
